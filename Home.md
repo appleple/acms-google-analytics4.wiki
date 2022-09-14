@@ -46,9 +46,9 @@ composer format
 
 リリース時の手順
 
-### 1. ServiceProvider．php と package.json のバージョンを書き換える
+### 1. ServiceProvider.php と package.json のバージョンを書き換える
 
-ServiceProvider．php と package.json のバージョンをリリースするバージョン番号に書き換えましょう。
+ServiceProvider.php と package.json のバージョンをリリースするバージョン番号に書き換えましょう。
 
 ### 2. リリースコミット
 
