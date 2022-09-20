@@ -30,6 +30,9 @@ npm ci
 npm run setup
 ```
 
+## 開発
+開発時に使用するコマンド
+
 ### phpシンタックスチェックを使用する
 
 ```sh
@@ -50,14 +53,16 @@ composer format
 
 ServiceProvider.php と package.json のバージョンをリリースするバージョン番号に書き換えましょう。
 
-### 2. リリースコミット
+
+### 2. 拡張アプリの配布用パッケージ生成
+
+```sh
+npm run package
+```
+
+### 3. リリースコミット
 
 ```sh
 npm run commit
 ```
 
-### 3. 拡張アプリの配布用パッケージ生成
-
-```sh
-npm run package
-```
