@@ -49,20 +49,17 @@ composer format
 
 リリース時の手順
 
-### 1. ServiceProvider.php と package.json のバージョンを書き換える
+### 1. リリース用のコマンドを実行
 
-ServiceProvider.php と package.json のバージョンをリリースするバージョン番号に書き換えましょう。
-
-
-### 2. 拡張アプリの配布用パッケージ生成
+以下はパッチバージョンの場合です。
 
 ```sh
-npm run package
+npm run release:patch
 ```
 
-### 3. リリースコミット
 
-```sh
-npm run commit
-```
+### 2. リリースノートの作成
+
+GitHubのリリースノート機能を活用して変更点をリリースノートに記述します。
+
 
