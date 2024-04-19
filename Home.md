@@ -16,8 +16,6 @@ Google Analytics4（GA4）と連携するための拡張アプリです。
 
 ## インストール
 
-/extension/plugins/GoogleAnalytics4/ で以下を実行する。
-
 ### 1. npmパッケージをインストールする
 
 ```sh
